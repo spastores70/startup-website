@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — NovaFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html">NovaFlow</a>
+        <button class="menu-btn" type="button" aria-label="Toggle menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="product.html">Product</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container page-shell contact-grid">
+      <section class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s make your next launch unforgettable.</h1>
+        <p>Share your goals, and we’ll turn them into a fast, polished web presence that feels premium from day one.</p>
+      </section>
+
+      <form class="contact-card">
+        <label>Name
+          <input type="text" placeholder="Alex Morgan" />
+        </label>
+        <label>Email
+          <input type="email" placeholder="alex@startup.io" />
+        </label>
+        <label>Project notes
+          <textarea rows="5" placeholder="Tell us what you want to launch."></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Send inquiry</button>
+      </form>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year"></span> NovaFlow</p><a href="mailto:hello@novaflow.example">hello@novaflow.example</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
